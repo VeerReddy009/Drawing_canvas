@@ -14,6 +14,7 @@ For deployment i used render because of the presence of the web sockets...
 - Ghost cursors
 - Username support
 - Undo / Redo
+-mobile support is also included
 
 ## Time Spent
-~4 days
+~3.5 days
